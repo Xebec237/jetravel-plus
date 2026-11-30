@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-11-29T18:57:31.480Z",
+ "updatedAt": "2026-11-30T23:50:39.323Z",
  "sources": {
   "draws": {
    "ok": true,
-   "at": "2026-11-29T18:57:31.480Z",
+   "at": "2026-11-30T23:50:39.323Z",
    "info": "40 tirages"
   },
   "news": {
    "ok": true,
-   "at": "2026-11-29T18:57:31.480Z",
+   "at": "2026-11-30T23:50:39.323Z",
    "info": "25 annonces"
   },
   "jobs": {
    "ok": true,
-   "at": "2026-11-29T18:57:31.480Z",
-   "info": "534 offres"
+   "at": "2026-11-30T23:50:39.323Z",
+   "info": "616 offres"
   }
  },
  "links": [
@@ -185,8 +185,8 @@
   },
   {
    "url": "https://www.immigratenwt.ca/",
-   "status": 504,
-   "ok": false
+   "status": 200,
+   "ok": true
   },
   {
    "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/canada-prioritizes-top-talent-in-2026-immigration-express-entry-categories.html",
