@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-06T18:58:39.848Z",
+ "updatedAt": "2026-12-08T00:13:57.363Z",
  "draws": [
+  {
+   "number": 457,
+   "date": "2026-12-07",
+   "key": "pnp",
+   "name": "Candidats des provinces",
+   "nameEn": "Provincial Nominee Program",
+   "size": 717,
+   "crs": 688
+  },
   {
    "number": 456,
    "date": "2026-11-26",
@@ -351,95 +360,86 @@
    "nameEn": "French-Language proficiency 2026-Version 2",
    "size": 4500,
    "crs": 409
-  },
-  {
-   "number": 417,
-   "date": "2026-05-27",
-   "key": "cec",
-   "name": "Expérience canadienne",
-   "nameEn": "Canadian Experience Class",
-   "size": 3000,
-   "crs": 518
   }
  ],
  "distribution": {
-  "asOf": "November 22, 2026",
-  "total": 238692,
+  "asOf": "December 6, 2026",
+  "total": 235802,
   "ranges": [
    {
     "min": 601,
     "max": 1200,
-    "count": 2068
+    "count": 779
    },
    {
     "min": 501,
     "max": 600,
-    "count": 43754
+    "count": 46437
    },
    {
     "min": 491,
     "max": 500,
-    "count": 11199
+    "count": 11233
    },
    {
     "min": 481,
     "max": 490,
-    "count": 12464
+    "count": 12618
    },
    {
     "min": 471,
     "max": 480,
-    "count": 15296
+    "count": 15352
    },
    {
     "min": 461,
     "max": 470,
-    "count": 14435
+    "count": 14302
    },
    {
     "min": 451,
     "max": 460,
-    "count": 13416
+    "count": 12932
    },
    {
     "min": 441,
     "max": 450,
-    "count": 12147
+    "count": 11828
    },
    {
     "min": 431,
     "max": 440,
-    "count": 11716
+    "count": 11329
    },
    {
     "min": 421,
     "max": 430,
-    "count": 10611
+    "count": 10270
    },
    {
     "min": 411,
     "max": 420,
-    "count": 10522
+    "count": 9932
    },
    {
     "min": 401,
     "max": 410,
-    "count": 11265
+    "count": 9817
    },
    {
     "min": 351,
     "max": 400,
-    "count": 45934
+    "count": 45586
    },
    {
     "min": 301,
     "max": 350,
-    "count": 16627
+    "count": 16290
    },
    {
     "min": 0,
     "max": 300,
-    "count": 7238
+    "count": 7097
    }
   ]
  }
