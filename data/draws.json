@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-08T22:09:58.537Z",
+ "updatedAt": "2026-12-10T01:13:20.558Z",
  "draws": [
+  {
+   "number": 458,
+   "date": "2026-12-09",
+   "key": "cec",
+   "name": "Expérience canadienne",
+   "nameEn": "Canadian Experience Class",
+   "size": 6000,
+   "crs": 550
+  },
   {
    "number": 457,
    "date": "2026-12-07",
@@ -351,15 +360,6 @@
    "nameEn": "Provincial Nominee Program",
    "size": 955,
    "crs": 730
-  },
-  {
-   "number": 418,
-   "date": "2026-05-28",
-   "key": "french",
-   "name": "Connaissance du français",
-   "nameEn": "French-Language proficiency 2026-Version 2",
-   "size": 4500,
-   "crs": 409
   }
  ],
  "distribution": {
