@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-12T03:53:26.956Z",
+ "updatedAt": "2026-12-13T02:29:49.113Z",
  "sources": {
   "draws": {
    "ok": true,
-   "at": "2026-12-12T03:53:26.956Z",
+   "at": "2026-12-13T02:29:49.113Z",
    "info": "40 tirages"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-12T03:53:26.956Z",
+   "at": "2026-12-13T02:29:49.113Z",
    "info": "25 annonces"
   },
   "jobs": {
    "ok": true,
-   "at": "2026-12-12T03:53:26.956Z",
-   "info": "755 offres"
+   "at": "2026-12-13T02:29:49.113Z",
+   "info": "256 offres"
   }
  },
  "links": [
@@ -50,8 +50,8 @@
   },
   {
    "url": "https://www.lefrancaisdesaffaires.fr/tests-diplomes/test-evaluation-francais-tef/tef-canada/",
-   "status": 0,
-   "ok": false
+   "status": 200,
+   "ok": true
   },
   {
    "url": "https://www.france-education-international.fr/test/tcf-canada",
@@ -115,8 +115,8 @@
   },
   {
    "url": "https://www.linkedin.com/jobs/",
-   "status": 429,
-   "ok": false
+   "status": 200,
+   "ok": true
   },
   {
    "url": "https://www.linkedin.com/",
