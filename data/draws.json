@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-16T04:54:14.369Z",
+ "updatedAt": "2026-12-16T20:06:34.598Z",
  "draws": [
+  {
+   "number": 460,
+   "date": "2026-12-16",
+   "key": "french",
+   "name": "Connaissance du français",
+   "nameEn": "French-Language proficiency 2026-Version 2",
+   "size": 3000,
+   "crs": 424
+  },
   {
    "number": 459,
    "date": "2026-12-14",
@@ -351,15 +360,6 @@
    "nameEn": "Physicians with Canadian Work Experience, 2026-Version 1",
    "size": 271,
    "crs": 223
-  },
-  {
-   "number": 420,
-   "date": "2026-06-23",
-   "key": "cec",
-   "name": "Expérience canadienne",
-   "nameEn": "Canadian Experience Class",
-   "size": 4000,
-   "crs": 516
   }
  ],
  "distribution": {
