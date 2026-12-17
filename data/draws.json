@@ -1,6 +1,15 @@
 {
- "updatedAt": "2026-12-16T20:06:34.598Z",
+ "updatedAt": "2026-12-17T17:00:31.692Z",
  "draws": [
+  {
+   "number": 461,
+   "date": "2026-12-17",
+   "key": "researchers",
+   "name": "Chercheurs (exp. canadienne)",
+   "nameEn": "Researchers with Canadian Work Experience, 2026-Version 2",
+   "size": 500,
+   "crs": 518
+  },
   {
    "number": 460,
    "date": "2026-12-16",
@@ -351,15 +360,6 @@
    "nameEn": "Healthcare and Social Services Occupations, 2026-Version 3",
    "size": 4000,
    "crs": 475
-  },
-  {
-   "number": 421,
-   "date": "2026-06-24",
-   "key": "physicians",
-   "name": "Médecins (exp. canadienne)",
-   "nameEn": "Physicians with Canadian Work Experience, 2026-Version 1",
-   "size": 271,
-   "crs": 223
   }
  ],
  "distribution": {
