@@ -1,20 +1,20 @@
 {
- "updatedAt": "2026-12-31T18:20:05.821Z",
+ "updatedAt": "2027-01-01T18:40:16.074Z",
  "sources": {
   "draws": {
    "ok": true,
-   "at": "2026-12-31T18:20:05.821Z",
+   "at": "2027-01-01T18:40:16.074Z",
    "info": "40 tirages"
   },
   "news": {
    "ok": true,
-   "at": "2026-12-31T18:20:05.821Z",
+   "at": "2027-01-01T18:40:16.074Z",
    "info": "25 annonces"
   },
   "jobs": {
    "ok": true,
-   "at": "2026-12-31T18:20:05.821Z",
-   "info": "256 offres"
+   "at": "2027-01-01T18:40:16.074Z",
+   "info": "311 offres"
   }
  },
  "links": [
@@ -115,8 +115,8 @@
   },
   {
    "url": "https://www.linkedin.com/jobs/",
-   "status": 200,
-   "ok": true
+   "status": 429,
+   "ok": false
   },
   {
    "url": "https://www.linkedin.com/",

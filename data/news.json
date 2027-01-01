@@ -1,6 +1,13 @@
 {
- "updatedAt": "2026-12-31T18:20:05.821Z",
+ "updatedAt": "2027-01-01T18:40:16.074Z",
  "items": [
+  {
+   "title": "Célébration du 80e anniversaire de la Loi sur la citoyenneté canadienne",
+   "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/2026/12/celebration-du-80e-anniversaire-de-la-loi-sur-la-citoyennete-canadienne.html",
+   "date": "2027-01-01",
+   "summary": "Le Canada est entré dans l’histoire en devenant le premier pays du Commonwealth à établir sa propre citoyenneté. Quatre-vingts ans plus tard, la citoyenneté canadienne reste un symbole fort d’appartenance et d’objectif partagé. Elle rassemble des personnes d’horizons très divers ",
+   "relevant": false
+  },
   {
    "title": "Déclaration à l’occasion de la Journée internationale des migrants",
    "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/2026/12/declaration-a-loccasion-de-la-journee-internationale-des-migrants.html",
@@ -168,13 +175,6 @@
    "date": "2026-07-17",
    "summary": "La ministre Metlege Diab soulignera le soutien plus généreux offert aux familles grâce à l’Allocation canadienne pour enfants",
    "relevant": false
-  },
-  {
-   "title": "Projets visant à soutenir les communautés francophones en situation minoritaire",
-   "url": "https://www.canada.ca/fr/immigration-refugies-citoyennete/nouvelles/2026/07/projets-visant-a-soutenir-les-communautes-francophones-en-situation-minoritaire0.html",
-   "date": "2026-07-08",
-   "summary": "Le Centre d’innovation en immigration francophone (CIIF) vise à intégrer les perspectives francophones dans les programmes d’immigration au Canada. Il promeut l’immigration auprès des employeurs francophones, facilite l’accès aux programmes et soutient la croissance des communaut",
-   "relevant": true
   }
  ]
 }
